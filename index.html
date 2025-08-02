@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <h1>REAL TIME VALIDATION USING IS</h1>
+        <hr>
+        <form id="loginform" onsubmit="validate(event)">
+            <feildset>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div>
+                    <label for="password">password:</label>
+                    <input type="password" id="password" name="password" minlength="8">
+                </div>
+                <div>
+                    <label for="age">age:</label>
+                    <input type="number" id="age" name="age" min="12" max="50">
+                </div>
+                <div>
+                    <button type="submit">Login</button>
+                </fieldset>
+            </form>
+            <div id="message"></div>
+            <script src="script.js"></script>
+            </body>
+            </html>
